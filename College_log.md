@@ -5,3 +5,4 @@
 23 December = Studying python for college exams.
 22 December = Studying ESC for college exams.
 15 December = Prep for college exams.
+16 December = Prep for college exams.

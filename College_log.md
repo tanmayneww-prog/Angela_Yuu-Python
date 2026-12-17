@@ -6,3 +6,4 @@
 22 December = Studying ESC for college exams.
 15 December = Prep for college exams.
 16 December = Prep for college exams.
+17 December = Prep for college exams.

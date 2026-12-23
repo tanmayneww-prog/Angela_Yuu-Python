@@ -25,4 +25,5 @@ for letter in chosen_word:
         display += letter
     else:
         display += "_"   
-print(display)        
+print(display)     
+   

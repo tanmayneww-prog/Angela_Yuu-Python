@@ -22,5 +22,6 @@ travel_vlog = {
         "total_visits" : 2
     }
 }
+# Calling a index
 
-print(travel_vlog["usa"]["places_visited_usa"][1])
+print(travel_vlog["usa"]["places_visited_usa"][1])      #Output - dc
